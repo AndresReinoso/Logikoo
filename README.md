@@ -24,7 +24,7 @@
 
 ### 🧪 Commercial Modules & Demos (In Development)
 
-* 🟡 **E-Commerce & Agency Executive BI Suite:** Multi-channel sales tracking, CAC, LTV, Blended ROAS, and automated stock reorder alerts. [Access the Ecommerce Looker Studio Dashboard](https://datastudio.google.com/reporting/8bcd22f6-cad0-498e-9fac-e400c8992cfd)
+* 🟡 **E-Commerce & Agency Executive BI Suite:** Multi-channel sales tracking, CAC, LTV, Blended ROAS, and automated stock reorder alerts. [Access the Ecommerce Looker Studio Dashboard Samples](https://datastudio.google.com/reporting/8bcd22f6-cad0-498e-9fac-e400c8992cfd) (https://datastudio.google.com/reporting/9adce16a-819d-4f79-b3cd-2c3bcca4f10b). 
 * 🟡 **Regional Real Estate Valuation & GIS Analyzer:** Spatial price tracking, rental yield analytics, and local market trends in Tolima. *(Coming Soon)*
 * 🟡 **Industrial Maintenance Predictive Scheduler:** Equipment usage logs and predictive uptime analytics for workshop operations. *(Coming Soon)*
 
