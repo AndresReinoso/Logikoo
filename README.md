@@ -36,8 +36,8 @@
 
 * **Data Engineering & ETL:** `Python` (Pandas, NumPy), `SQL` (BigQuery, PostgreSQL)
 * **Visualization Layer:** `Google Looker Studio`, `Streamlit`, `Plotly Express`
-* **Workflow Automation:** `Make`, `Zapier`, Webhooks (WhatsApp/CRM onboarding)
-* **API Integrations:** Shopify, Stripe, Meta Ads, Google Analytics 4 (GA4)
+* **Workflow Automation:** `Make`, `Zapier`, Webhooks (WhatsApp/CRM onboarding) *(Coming Soon)*
+* **API Integrations:** Shopify, Stripe, Meta Ads, Google Analytics 4 (GA4) *(Coming Soon)*
 
 ---
 
